@@ -5,29 +5,33 @@ Análisis de Cyclistic: Cómo no perder usuarios cuando todo se va a la M#####
 
 ###Los datasets originales (Q1 2019 y Q1 2020) fueron obtenidos de la base de datos abierta de Divvy Bikes. Debido a que el archivo de 2020 supera los 25MB, se omiten los archivos crudos en este repositorio, pero se incluye el script de Python que procesa los datos directamente desde la fuente o localmente####
 
-De qué trata este proyecto
-Es el caso de estudio de Google (Q1 2019 vs Q1 2020), pero con un enfoque real. Analicé más de 700,000 viajes para entender por qué la gente deja de pagar cuando hay crisis y cómo podemos evitarlo. No es solo contar viajes, es entender el negocio.
+2. Tu README Sincero para GitHub
+Copiá y pegá esto. Es directo, explica quién sos y por qué este análisis es distinto:
+
+Análisis de Cyclistic: Cómo no quedar "pedaleando en el aire" ante una crisis
+🚲 De qué va esto
+Es el caso de estudio de Google, pero analizado con una mentalidad de Continuidad de Negocio. Analicé 700,000 viajes (Q1 2019 vs Q1 2020) para entender cómo reacciona el usuario cuando la realidad cambia de golpe.
 
 🛠️ Herramientas
-Python (Pandas): Para limpiar el desastre de datos y encontrar tendencias que en Excel no se ven.
+Python (Pandas): Para limpiar el desorden de los datos crudos y encontrar las tendencias reales.
 
-Tableau: Para mostrar los resultados de forma clara.
+Tableau Public: Para armar el tablero de control y contar la historia.
 
-🔍 Lo que encontré (La posta de los datos)
-El "miedo" al transporte público: En marzo 2020, los usuarios casuales crecieron un 109% antes de que cerraran todo. La gente ya estaba usando la bici para aislarse del virus.
+🔍 La posta de los datos
+El "salto" antes del cierre: En Marzo 2020, los usuarios casuales crecieron un 109% antes de la cuarentena. La gente ya buscaba la bici para evitar el transporte público por miedo al contagio.
 
-Los Jueves vs. los Martes: Comparando 2019 y 2020, se nota clarito cómo cambió el hábito del que labura (Subscriber) y cómo se desplomó la rutina cuando empezó el ruido del COVID.
+La fatiga del suscriptor: El que usa la bici para laburar toda la semana, el finde descansa. El uso cae un 50% los sábados y domingos. Esa es capacidad desperdiciada que la empresa tiene que aprovechar.
 
-La fatiga del suscriptor: El que usa la bici para laburar de lunes a viernes, el finde no la quiere ver ni en fotos. El uso cae un 50%. Esa es una oportunidad desperdiciada para la empresa: bicis paradas que nadie usa.
+El impacto real: El 21 de marzo de 2020 Chicago se cerró y los viajes se desplomaron. Ahí es donde falló no tener un plan de contingencia.
 
-💡 Ideas para el negocio (Plan de Contingencia)
-Viniendo del mundo de la TV, sé que hay que estar "listo para lo imprevisto". Si un usuario se baja de la suscripción, es muy difícil que vuelva por la fricción o la "culpa" de haber dejado el ejercicio. Mi propuesta:
+💡 Mi propuesta (Plan de Contingencia)
+Laburo en televisión y sé que hay que estar "listo para lo imprevisto". Mi idea no es solo mostrar qué pasó, sino proponer qué hacer:
 
-Plan Lite (Weekend Explorer): Si el suscriptor descansa el finde, hay que "evangelizar" al usuario casual que sí sale esos días. Un plan barato, solo para findes, para captar a ese público que no quiere el compromiso del pase anual.
+Plan Lite (Weekend Explorer): Captar al usuario casual de los findes con un plan barato y flexible, ocupando las bicis que los suscriptores dejan libres.
 
-Botón de "Pausa" (Freeze): Si explota una pandemia o hay crisis, dejar que el usuario pause su cuenta en lugar de cancelarla. Mantener el vínculo es más barato que salir a buscar un cliente nuevo después.
+Botón de Pausa (Freeze): Ante una crisis, dejar que el usuario "congele" su cuenta. Si la cancela, es muy difícil que vuelva por la fricción psicológica o la vergüenza de haber dejado el hábito.
 
-Alertas tempranas: Usar Python para detectar cambios de comportamiento (como lo que pasó en marzo 2020) y reaccionar antes de que el cliente se dé de baja.
+Anticipación: Usar los datos para detectar cambios de conducta y ofrecer soluciones antes de que el cliente se dé de baja.
 
 📊 Gráficos y Dashboard
 Acá podés ver cómo se ve el "acantilado" de marzo 2020 y la caída de la demanda:
