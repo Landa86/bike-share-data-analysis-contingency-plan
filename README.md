@@ -3,6 +3,8 @@ portfolio
 
 Análisis de Cyclistic: Cómo no perder usuarios cuando todo se va a la M#####
 
+###Los datasets originales (Q1 2019 y Q1 2020) fueron obtenidos de la base de datos abierta de Divvy Bikes. Debido a que el archivo de 2020 supera los 25MB, se omiten los archivos crudos en este repositorio, pero se incluye el script de Python que procesa los datos directamente desde la fuente o localmente####
+
 De qué trata este proyecto
 Es el caso de estudio de Google (Q1 2019 vs Q1 2020), pero con un enfoque real. Analicé más de 700,000 viajes para entender por qué la gente deja de pagar cuando hay crisis y cómo podemos evitarlo. No es solo contar viajes, es entender el negocio.
 
